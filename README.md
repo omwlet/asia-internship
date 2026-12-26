@@ -1,6 +1,6 @@
-# 🌏 Asia-Based & Remote Tech Internships — 2026
+# 🌏 Asia-Based & Remote Tech Internships — 2026–2027
 
-A community-maintained list of **2026 tech internships** located in **Asia** or **fully remote** (open to applicants based in Asia). Inspired by [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
+A community-maintained list of **2026–2027 tech internships** located in **Asia** or **fully remote** (open to applicants based in Asia). Inspired by [SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships).
 
 🎯 **Who is this for?** Students and early-career developers in Asia (or anywhere, for remote roles) looking for Software Engineering, Data, Product, Security, and other tech internships.
 
@@ -18,16 +18,35 @@ A community-maintained list of **2026 tech internships** located in **Asia** or 
 
 | Company | Role | Location | Application Link / Status | Date Posted |
 |---------|------|----------|---------------------------|-------------|
+| Grab | Intern [GIP] - Software Engineer, Android (Jan–Jun 2027) | 🇮🇩 Jakarta, Indonesia | 🟢 [Apply](https://www.grab.careers/en/jobs/744000168291669/intern-gip-software-engineer-android/) | 2026-12-26 |
+| Agoda | [Cooperative Internship 2027] Back-end Internship BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8335928) | 2026-12-24 |
+| Agoda | [Cooperative Internship 2027] Data Internship BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8335925) | 2026-12-24 |
+| Agoda | [Cooperative Internship 2027] Data Pipeline Intern BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8358205) | 2026-12-24 |
+| Agoda | [Cooperative Internship 2027] Data Platform Intern, Devops | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8358246) | 2026-12-24 |
+| Agoda | [Cooperative Internship 2027] Full-stack Internship BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8358252) | 2026-12-24 |
+| Agoda | [Cooperative Internship 2027] Infrastructure Internship BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8335941) | 2026-12-24 |
+| Agoda | [Cooperative Internship 2027] Security Analyst Intern, Security team | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8305482) | 2026-12-24 |
+| Agoda | [Summer Internship 2027] Back-end Internship BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8358244) | 2026-12-24 |
+| Agoda | [Summer Internship 2027] Back-end Internship BKK, GPT Tools | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8355555) | 2026-12-24 |
+| Agoda | [Summer Internship 2027] CEG Data Analytics Intern (Bangkok Based) | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8335899) | 2026-12-24 |
+| Agoda | [Summer Internship 2027] Data Platform Intern, Devops | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8335927) | 2026-12-24 |
+| Agoda | [Summer Internship 2027] Full-stack Internship BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8335922) | 2026-12-24 |
+| Agoda | [Summer Internship 2027] Infrastructure Internship BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8358261) | 2026-12-24 |
+| Agoda | [Summer Internship 2027] Supply Analytics Intern | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8358027) | 2026-12-24 |
+| Agoda | [Summer Internship 2027] Supply Full-stack Internship BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8335924) | 2026-12-24 |
+| Agoda | [Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months) | 🇸🇬 Singapore | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8416604) | 2026-12-24 |
+| GoTo (Gojek & Tokopedia) | Data Scientist Intern - KYC | 🇮🇩 Jakarta, Indonesia | 🟢 [Apply](https://jobs.lever.co/GoToGroup/8724475c-9076-4d99-b31b-edb5f2401cab) | 2026-12-24 |
+| Ninja Van | Internship (IT) | 🇲🇾 Subang Jaya, Malaysia | 🟢 [Apply](https://jobs.lever.co/ninjavan/134f70fa-94ec-4028-80ad-6e240e3c9802) | 2026-12-24 |
 | Shopee | Data Analytics & AI Automation Intern | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://careers.shopee.co.th/job-detail/J02162462/1) | 2026-07-08 |
-| Rakuten | TECH Camp — Summer Long-term Internship 2026 (SWE, Infra, Data, Security) | 🇯🇵 Japan | 🟡 [Apply by 2026-07-15](https://global.rakuten.com/corp/careers/graduates/event/) | 2026-07-07 |
-| Agoda | Full-Stack Software Engineering Intern (Summer 2026) | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://careersatagoda.com/job/7366718-summer-internship-2026-full-stack-internship-bkk/) | 2026-07-07 |
-| Agoda | Infrastructure Intern (Summer 2026) | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://careersatagoda.com/job/7366735-summer-internship-2026-infrastructure-bkk/) | 2026-07-07 |
+| Rakuten | TECH Camp — Summer Long-term Internship 2026 (SWE, Infra, Data, Security) | 🇯🇵 Japan | 🔴 [Closed](https://global.rakuten.com/corp/careers/graduates/event/) | 2026-07-07 |
+| Agoda | Full-Stack Software Engineering Intern (Summer 2026) | 🇹🇭 Bangkok, Thailand | 🔴 [Closed](https://careersatagoda.com/job/7366718-summer-internship-2026-full-stack-internship-bkk/) | 2026-07-07 |
+| Agoda | Infrastructure Intern (Summer 2026) | 🇹🇭 Bangkok, Thailand | 🔴 [Closed](https://careersatagoda.com/job/7366735-summer-internship-2026-infrastructure-bkk/) | 2026-07-07 |
 | Shopee (Sea) | Software Engineer Intern | 🇸🇬 Singapore | 🟢 [Apply](https://careers.shopee.sg/job-detail/2336) | 2026-07-07 |
 | ByteDance / TikTok | Software Engineer Intern (multiple teams) | 🇸🇬 Singapore & APAC | 🟢 [Apply](https://joinbytedance.com/earlycareers) | 2026-07-07 |
-| Grab | Software Engineer Intern | 🇨🇳 Beijing, China | 🟢 [Apply](https://www.grab.careers/en/teams/internships/) | 2026-07-07 |
-| Grab | Mobile (Android) Software Engineer Intern | 🇲🇾 Petaling Jaya, Malaysia | 🟢 [Apply](https://www.grab.careers/en/teams/internships/) | 2026-07-07 |
+| Grab | Software Engineer Intern | 🇨🇳 Beijing, China | 🔴 [Closed](https://www.grab.careers/en/teams/internships/) | 2026-07-07 |
+| Grab | Mobile (Android) Software Engineer Intern | 🇲🇾 Petaling Jaya, Malaysia | 🔴 [Closed](https://www.grab.careers/en/teams/internships/) | 2026-07-07 |
 | Mercari | Software Engineer Intern (Mercari / Merpay / Mercoin) | 🇯🇵 Tokyo, Japan (remote OK within Japan) | 🟢 [Apply](https://apply.workable.com/mercari/j/FE4DFD158A) | 2026-07-07 |
-| GoTo (Gojek & Tokopedia) | Full Stack Engineer Intern (GoSquads) | 🇮🇩 Jakarta, Indonesia | 🟢 [Apply](https://www.gojek.io/careers) | 2026-07-07 |
+| GoTo (Gojek & Tokopedia) | Full Stack Engineer Intern (GoSquads) | 🇮🇩 Jakarta, Indonesia | 🔴 [Closed](https://www.gojek.io/careers) | 2026-07-07 |
 | VNG | VNG Tech Fresher / Internship Program | 🇻🇳 Ho Chi Minh City, Vietnam | 🟢 [Apply](https://career.vng.com.vn/danh-cho-sinh-vien/13-vng-tech-fresher) | 2026-07-07 |
 
 *Sorted by `Date Posted` (newest first). Closed roles are marked 🔴 and pruned monthly.*

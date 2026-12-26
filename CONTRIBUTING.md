@@ -10,7 +10,7 @@ Please read these rules before opening a Pull Request.
 1. **No duplicates.** Search the README (Ctrl+F the company name) before adding. If the same company has *multiple distinct roles*, separate rows are fine.
 2. **Official links only.** The application link must point to the company's careers page or official ATS posting (Greenhouse, Lever, Workday, etc.). ❌ No referral links, ❌ no link shorteners (bit.ly etc.), ❌ no third-party aggregators (LinkedIn/Indeed links only if the company has no direct posting).
 3. **Verify the link works** and the role is still accepting applications *at the time of your PR*.
-4. **Scope:** the role must be a **tech internship for 2026** and either:
+4. **Scope:** the role must be a **tech internship for 2026 or 2027** and either:
    - physically located in an **Asian country**, or
    - **fully remote** and open to applicants based in Asia (state time-zone restrictions in the Location column, e.g., `🌐 Remote (UTC+7 ±3h)`).
 5. **Proper markdown links:** `[Apply](https://example.com/job/123)` — never paste a bare URL into the table.
