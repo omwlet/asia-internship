@@ -2,7 +2,7 @@ name: Discover New Listings
 
 on:
   schedule:
-    - cron: "0 3 * * 4"   # Thursdays 03:00 UTC — offset from the Monday link check
+    - cron: "0 3 * * *"   # Daily 03:00 UTC (10:00 Bangkok) — an hour after the link check
   workflow_dispatch:
 
 jobs:

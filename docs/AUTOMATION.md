@@ -13,7 +13,7 @@ the README. It rejects rows with the wrong column count, bad dates, missing
 status emoji, missing application links, or link shorteners — so maintainers
 only review substance, not formatting.
 
-### Weekly link check — every Monday
+### Link check — every day
 
 [`link-checker.yml`](../.github/workflows/link-checker.yml) runs two jobs:
 
@@ -28,7 +28,7 @@ only review substance, not formatting.
 > **Settings → Actions → General → Workflow permissions →
 > ✅ "Allow GitHub Actions to create and approve pull requests"**.
 
-### Listing discovery — every Thursday
+### Listing discovery — every day
 
 [`discover-listings.yml`](../.github/workflows/discover-listings.yml) runs
 [`scripts/discover_listings.py`](../scripts/discover_listings.py), which polls the
@@ -60,7 +60,7 @@ maintainer reviews them, which is why they arrive as a PR rather than a commit.
 
 ## Key operational choices
 
-- **Weekly, not on every PR** — hammering ATS domains on each push risks rate-limiting / IP blocks.
+- **Daily, not on every PR** — hammering ATS domains on each push risks rate-limiting / IP blocks.
 - **Retry with backoff and a browser-like User-Agent** — many career sites block default bot
   agents, causing false positives.
 - **Report via Issues, never auto-delete rows** — a human confirms before a listing is removed.

@@ -1,8 +1,8 @@
-name: Weekly Broken Link Check
+name: Daily Broken Link Check
 
 on:
   schedule:
-    - cron: "0 2 * * 1"   # Every Monday 02:00 UTC (~09:00–11:00 across Asia)
+    - cron: "0 2 * * *"   # Daily 02:00 UTC (09:00 Bangkok)
   workflow_dispatch:        # Allow manual runs from the Actions tab
 
 permissions:
@@ -45,7 +45,7 @@ jobs:
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v5
         with:
-          title: "🔗 Weekly link check: broken links detected"
+          title: "🔗 Daily link check: broken links detected"
           content-filepath: ./lychee/out.md
           labels: expired-link, automated-report
 
@@ -80,10 +80,10 @@ jobs:
       - name: Open PR marking rows closed
         uses: peter-evans/create-pull-request@v7
         with:
-          commit-message: "Mark dead listings as closed (weekly link check)"
+          commit-message: "Mark dead listings as closed (daily link check)"
           title: "🔴 Auto-close: dead application links detected"
           body: |
-            The weekly deep link check found listings whose application links
+            The daily deep link check found listings whose application links
             appear dead or explicitly closed:
 
             ```

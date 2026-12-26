@@ -42,7 +42,7 @@ TECH_TITLE_RE = re.compile(
     r"back[- ]end|frontend|front[- ]end|full[- ]?stack|mobile|android|ios|web|"
     r"machine learning|ml|ai|artificial intelligence|devops|sre|infrastructure|"
     r"platform|cloud|security|cyber\w*|qa|quality assurance|test\w*|database|"
-    r"network\w*|blockchain|computer science|it|technology|tech)\b",
+    r"networking|network (?:engineer\w*|security|infrastructure|operations)|blockchain|computer science|it|technology|tech)\b",
     re.I,
 )
 
