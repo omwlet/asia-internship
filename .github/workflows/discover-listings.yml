@@ -29,6 +29,7 @@ jobs:
             echo "report<<EOF"
             cat report.txt
             echo "EOF"
+            echo "count=$(grep -c '^NEW:' report.txt || true)"
           } >> "$GITHUB_OUTPUT"
           rm report.txt
 
@@ -37,6 +38,7 @@ jobs:
         run: python scripts/validate_table.py
 
       - name: Open PR with proposed listings
+        id: pr
         uses: peter-evans/create-pull-request@v7
         with:
           commit-message: "Add newly discovered internships from ATS job boards"
@@ -50,10 +52,23 @@ jobs:
             ```
 
             Each row was filtered for **internship + tech + Asia/remote** and
-            checked against the existing table, but nothing here is verified by
-            a human yet. Before merging, confirm each posting is a genuine 2026
-            tech internship and that the link opens the real application page.
-            Delete any row that does not belong.
+            checked against the existing table, but not verified by a human.
+            Runs with 25 or fewer new rows are merged automatically; larger
+            ones stay open for review. To drop a listing for good, delete its
+            row and add its URL to `ignore` in `scripts/sources.json`.
           branch: auto/new-listings
           delete-branch: true
           labels: new-listing, automated-report
+
+      # The table was validated above. An unusually large batch suggests a filter
+      # or API problem, so it waits for a human instead.
+      - name: Merge the listings into main
+        if: >-
+          steps.pr.outputs.pull-request-number != '' &&
+          fromJSON(steps.discover.outputs.count) > 0 &&
+          fromJSON(steps.discover.outputs.count) <= 25
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.pr.outputs.pull-request-number }}
+          SHA: ${{ steps.pr.outputs.pull-request-head-sha }}
+        run: gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --squash --delete-branch --match-head-commit "$SHA"

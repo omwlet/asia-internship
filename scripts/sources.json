@@ -7,5 +7,8 @@
     { "company": "Thoughtworks", "ats": "greenhouse", "token": "thoughtworks" },
     { "company": "GoTo (Gojek & Tokopedia)", "ats": "lever", "token": "GoToGroup" },
     { "company": "Ninja Van", "ats": "lever", "token": "ninjavan" }
+  ],
+  "ignore": [
+    "https://jobs.lever.co/ninjavan/c0b2b24f-d19d-44ef-b12e-2961009c4aa5"
   ]
 }

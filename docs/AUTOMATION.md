@@ -1,7 +1,7 @@
 # Automation: How This Repo Maintains Itself
 
-**Goal:** keep the list accurate with minimal manual work, while a human always
-approves changes before they land.
+**Goal:** keep the list accurate with minimal manual work. New listings are added
+automatically; closing a listing still needs a human.
 
 ## What runs today
 
@@ -33,8 +33,8 @@ only review substance, not formatting.
 [`discover-listings.yml`](../.github/workflows/discover-listings.yml) runs
 [`scripts/discover_listings.py`](../scripts/discover_listings.py), which polls the
 public Greenhouse and Lever APIs for every board in
-[`scripts/sources.json`](../scripts/sources.json) and opens a PR proposing rows
-that pass all three filters:
+[`scripts/sources.json`](../scripts/sources.json) and opens a PR with rows
+that pass all three filters, then **merges it into `main` automatically**:
 
 | Filter | How it works |
 |---|---|
@@ -47,6 +47,12 @@ skipped, so re-runs propose nothing new. The proposed table is passed through
 `validate_table.py` before the PR opens, so a regex or API change can never
 produce a malformed table.
 
+**Safety limit:** a run that finds more than 25 new rows is left open for review,
+because a batch that size usually means a filter or API problem.
+
+**Removing a listing for good:** delete its row *and* add its URL to `ignore` in
+`sources.json`. Deleting only the row lets the next run add it back.
+
 **Adding a company:** find its public board token — Greenhouse boards answer at
 `boards-api.greenhouse.io/v1/boards/<token>/jobs`, Lever at
 `api.lever.co/v0/postings/<token>` — and append an entry to `sources.json`.
@@ -54,9 +60,10 @@ No code changes needed.
 
 ## Design rule
 
-Every automation here **proposes; a human disposes.** Bots open issues and pull
-requests, never commit to `main`. Discovered listings are unverified until a
-maintainer reviews them, which is why they arrive as a PR rather than a commit.
+**Adding is automatic; closing is not.** New listings merge themselves once they
+pass the filters and `validate_table.py`, so they are not checked by a human. Each
+batch still goes through a PR, which makes it easy to revert. Marking a role 🔴
+Closed arrives as a PR for a maintainer to merge.
 
 ## Key operational choices
 
