@@ -8,8 +8,10 @@ Usage:
   python scripts/discover_listings.py           # report candidates only
   python scripts/discover_listings.py --write   # also insert them into README.md
 
-Nothing is published automatically: the workflow opens a pull request so a
-maintainer confirms each listing before it reaches the table.
+The workflow merges the result into main without review, so the filters here and
+the "ignore" list in sources.json are the only gate. To remove a listing for
+good, delete its row AND add its URL to "ignore"; otherwise the next run adds it
+back while the posting is still live.
 """
 
 from __future__ import annotations
@@ -42,7 +44,7 @@ TECH_TITLE_RE = re.compile(
     r"back[- ]end|frontend|front[- ]end|full[- ]?stack|mobile|android|ios|web|"
     r"machine learning|ml|ai|artificial intelligence|devops|sre|infrastructure|"
     r"platform|cloud|security|cyber\w*|qa|quality assurance|test\w*|database|"
-    r"network\w*|blockchain|computer science|it|technology|tech)\b",
+    r"networking|network (?:engineer\w*|security|infrastructure|operations)|blockchain|computer science|it|technology|tech)\b",
     re.I,
 )
 
@@ -158,6 +160,7 @@ def escape_cell(text: str) -> str:
 
 def classify_location(raw: str) -> str | None:
     """Return a display location with flag, or None if not Asia/remote."""
+    raw = re.sub(r"\s+based\b", "", raw, flags=re.I)  # "Bangkok based, Thailand"
     text = raw.lower()
     for name in sorted(COUNTRIES, key=len, reverse=True):
         if re.search(rf"\b{re.escape(name)}\b", text):
@@ -245,6 +248,7 @@ def main() -> int:
     config = json.loads(SOURCES.read_text(encoding="utf-8"))
     readme = README.read_text(encoding="utf-8")
     known_urls, known_pairs = existing_keys(readme)
+    known_urls |= {normalize_url(u) for u in config.get("ignore", [])}
 
     found: list[Listing] = []
     for src in config["sources"]:
