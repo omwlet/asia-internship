@@ -18,6 +18,15 @@ A community-maintained list of **2026–2027 tech internships** located in **Asi
 
 | Company | Role | Location | Application Link / Status | Date Posted |
 |---------|------|----------|---------------------------|-------------|
+| LINE MAN Wongnai | Junior 2027 - Data Scientist (Summer Internship) | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://careers.lmwn.com/junior-2027-summer-internship/1921-junior-2027-data-scientist) | 2027-01-02 |
+| LINE MAN Wongnai | Junior 2027 - Software Engineer (Summer Internship) | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://careers.lmwn.com/junior-2027-summer-internship/1925-junior-2027-software-engineer) | 2027-01-02 |
+| Sertis | Data Scientist Intern | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/sertis/jobs/8843973002) | 2027-01-02 |
+| Sertis | Software Engineer Intern (Jan–May 2027) | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/sertis/jobs/8970273002) | 2027-01-02 |
+| Dymon Asia | AI Research Intern (Jan–Jun / Jul–Dec 2027) | 🇸🇬 Singapore | 🟢 [Apply](https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4007225201) | 2027-01-02 |
+| Woven by Toyota | Machine Learning Engineer (FY27 Internship, Jun or Aug 2027 start) | 🇯🇵 Tokyo, Japan | 🟡 [Apply by 2027-02-01](https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1) | 2027-01-02 |
+| Woven by Toyota | AI / ML Engineer, Digital Twin Platform (FY27 Internship, PhD, Jun or Aug 2027 start) | 🇯🇵 Tokyo, Japan | 🟡 [Apply by 2027-02-01](https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8) | 2027-01-02 |
+| Woven by Toyota | Machine Learning Platform Engineer (FY27 Internship, Jun or Aug 2027 start) | 🇯🇵 Tokyo, Japan | 🟡 [Apply by 2027-02-01](https://jobs.lever.co/woven-by-toyota/1bf44129-f171-4896-ae20-5a1d6e688aaf) | 2027-01-02 |
+| Woven by Toyota | Software Engineer, Backend & Frontend & Facility (FY27 Internship, Jun or Aug 2027 start) | 🇯🇵 Tokyo, Japan | 🟡 [Apply by 2027-02-01](https://jobs.lever.co/woven-by-toyota/13635aa3-4b1a-4f1e-bed4-4669034dd82b) | 2027-01-02 |
 | Grab | Intern [GIP] - Software Engineer, Android (Jan–Jun 2027) | 🇮🇩 Jakarta, Indonesia | 🟢 [Apply](https://www.grab.careers/en/jobs/744000168291669/intern-gip-software-engineer-android/) | 2026-12-26 |
 | Agoda | [Cooperative Internship 2027] Back-end Internship BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8335928) | 2026-12-24 |
 | Agoda | [Cooperative Internship 2027] Data Internship BKK | 🇹🇭 Bangkok, Thailand | 🟢 [Apply](https://job-boards.greenhouse.io/agoda/jobs/8335925) | 2026-12-24 |
