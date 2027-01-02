@@ -5,6 +5,7 @@
     { "company": "Xendit", "ats": "greenhouse", "token": "xendit" },
     { "company": "Mercari", "ats": "greenhouse", "token": "mercari" },
     { "company": "Thoughtworks", "ats": "greenhouse", "token": "thoughtworks" },
+    { "company": "Sertis", "ats": "greenhouse", "token": "sertis" },
     { "company": "GoTo (Gojek & Tokopedia)", "ats": "lever", "token": "GoToGroup" },
     { "company": "Ninja Van", "ats": "lever", "token": "ninjavan" }
   ],
